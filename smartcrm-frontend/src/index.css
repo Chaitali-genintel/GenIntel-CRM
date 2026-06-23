@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+ 
+ 
+/* =====================================================
+   GLOBAL STYLES
+===================================================== */
+ 
+body {
+ 
+  margin: 0;
+ 
+  padding: 0;
+ 
+  font-family: Inter, sans-serif;
+ 
+  background-color: #f8fafc;
+ 
+  color: #0f172a;
+}
+ 
+ 
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+ 
+::-webkit-scrollbar {
+ 
+  width: 8px;
+ 
+  height: 8px;
+}
+ 
+::-webkit-scrollbar-track {
+ 
+  background: #f1f5f9;
+}
+ 
+::-webkit-scrollbar-thumb {
+ 
+  background: #cbd5e1;
+ 
+  border-radius: 10px;
+}
+ 
+::-webkit-scrollbar-thumb:hover {
+ 
+  background: #94a3b8;
+}
+ 
+ 
+/* =====================================================
+   COMMON CLASSES
+===================================================== */
+ 
+.page-container {
+ 
+  @apply p-6;
+}
+ 
+.card {
+ 
+  @apply bg-white rounded-2xl shadow-card p-5 border border-borderclr;
+}
+ 
+.page-title {
+ 
+  @apply text-2xl font-bold text-secondary;
+}
+ 
+.table-header {
+ 
+  @apply bg-slate-100 text-slate-700 text-sm uppercase;
+}
+ 
+.input-box {
+ 
+  @apply w-full border border-slate-300 rounded-xl px-4 py-2 outline-none focus:ring-2 focus:ring-primary;
+}
+ 
+.btn-primary {
+ 
+  @apply bg-primary text-white px-5 py-2 rounded-xl hover:bg-blue-700 transition;
+}
+ 
+.btn-secondary {
+ 
+  @apply bg-slate-200 text-slate-800 px-5 py-2 rounded-xl hover:bg-slate-300 transition;
+}
+ 
+.status-success {
+ 
+  @apply bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold;
+}
+ 
+.status-danger {
+ 
+  @apply bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-semibold;
+}
+ 
+.status-warning {
+ 
+  @apply bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-semibold;
+}
+
+/* =====================================================
+   KANBAN BOARD STYLES (only for LeadKanbanPage)
+===================================================== */
+.kanban-column {
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.kanban-card {
+  cursor: default;
+}
+
+.kanban-card [draggable="true"] {
+  cursor: grab;
+}
+
+.kanban-card [draggable="true"]:active {
+  cursor: grabbing;
+}
+
+
+
+

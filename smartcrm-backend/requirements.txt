@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+pydantic
+pydantic-settings
+passlib
+bcrypt
+python-jose
+email-validator
+python-multipart
+cryptography
+pip uninstall bcrypt passlib -y
+pip install passlib==1.7.4 bcrypt==4.0.1
